@@ -1,0 +1,34 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NVPL | Dashboard</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="card">
+        <div class="logo">NV<span>PL</span></div>
+
+        <h1>Dashboard</h1>
+        <p class="subtitle">You have successfully signed in.</p>
+
+        <div class="account">
+            <p>Username: <strong>{{ username }}</strong></p>
+            <p>Role: <strong>{{ role }}</strong></p>
+            <p>Status: <strong>Authenticated</strong></p>
+        </div>
+
+        <form method="POST" action="/logout">
+            <button type="submit">Sign out</button>
+        </form>
+
+        <p class="footer">NVPL Cybersecurity Project · Local Lab</p>
+    </div>
+
+</body>
+</html>
+
